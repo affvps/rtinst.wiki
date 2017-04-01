@@ -28,7 +28,7 @@ After you have run the script and everything is working, I suggest a reboot, the
 Run the script from root, or if you have a sudo user already set up you can run it from there. If for some reason it is interrupted you can run it again to completion. Running the script multiple times will not cause any problems.
 
 First download the script:
-`wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtinst.sh`
+[`wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtinst.sh`]
 
 and then to run it:
 
