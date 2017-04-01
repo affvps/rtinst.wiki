@@ -139,3 +139,7 @@ rt -i
 rt -i stop
 rt -i start
 rt -i restart
+
+安装完以后不断开ssh，执行
+`sed -i '/^PermitRootLogin/ c\PermitRootLogin yes' /etc/ssh/sshd_config && sudo service ssh restart`
+可以实现root账号登陆
